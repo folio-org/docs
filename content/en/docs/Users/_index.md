@@ -50,6 +50,7 @@ For all Users capabilities:
 | *Users: Can create, edit and remove proxies* | *UI-Users Proxies* | Data | Manage |
 | *Users: Can delete user profile if user does not have any open transactions* | *UI-Users* | Data | Delete |
 | *Users: Can edit user profile* | *UI-Users* | Data | Edit | 
+| *Users: Can manage user/role assignments* | *UI-Users* | Data | Manage | 
 | *Users: Can process lost items requiring actual cost* | *UI-Users Lost-Items-Requiring-Actual-Cost* | Procedural | Execute |
 | *Users: Can view fees/fines and loans* | *UI-Users Feesfines* | Data | View |
 | *Users: Can view permissions assigned to users* | *UI-Users Perms* | Data | View |
@@ -57,6 +58,7 @@ For all Users capabilities:
 | *Users: Can view proxies assigned to users* | *UI-Users Proxies* | Data | View |
 | *Users: Can view reading room access* | *UI-Users Reading-Room-Access* | Data | View | 
 | *Users: Can view service points assigned to users* | *UI-Users User-Service-Points* | Data | View |
+| *Users: Can view user/role assignments* | *UI-Users Roles* | Data | View |
 | *Users: Can view and edit reading room access* | *UI-Users Reading-Room-Access* | Data | Edit |
 | *Users: Can view, edit, and delete profile pictures* | *UI-Users Profile-Pictures* | Data | Manage |
 | *Users: Create and download Cash drawer reconciliation report* | *UI-Users Cash-Drawer-Report* | Procedural | Execute |
