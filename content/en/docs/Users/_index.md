@@ -812,6 +812,7 @@ To resolve a claim on an item:
 3. If you are going to bill the patron for the item, choose **Declare lost**. If you will not be billing the patron for the item, choose **Mark as missing**.
 4. In the pop-up window that appears, FOLIO will show a message to confirm the action you wish to take. Enter any additional information about the patron’s claim (required).
 5. Click **Confirm**.
+6. The resolve claim also adds a note to the user record. This uses the "General note" note type, so this note type should not be deleted from settings.
 
 
 If you choose to declare the item lost, FOLIO will check the associated lost item fee policy for the loan and charge fees/fines as configured in that policy.
