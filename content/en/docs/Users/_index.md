@@ -50,7 +50,7 @@ For all Users capabilities:
 | *Users: Can create, edit and remove proxies* | *UI-Users Proxies* | Data | Manage |
 | *Users: Can delete user profile if user does not have any open transactions* | *UI-Users* | Data | Delete |
 | *Users: Can edit user profile* | *UI-Users* | Data | Edit | 
-| *Users: Can manage user/role assignments* | *UI-Users* | Data | Manage | 
+| *Users: Can manage user/role assignments* | *UI-Users Roles* | Data | Manage | 
 | *Users: Can process lost items requiring actual cost* | *UI-Users Lost-Items-Requiring-Actual-Cost* | Procedural | Execute |
 | *Users: Can view fees/fines and loans* | *UI-Users Feesfines* | Data | View |
 | *Users: Can view permissions assigned to users* | *UI-Users Perms* | Data | View |
